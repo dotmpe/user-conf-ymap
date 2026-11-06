@@ -1,0 +1,2 @@
+x (C) 2026-11-06 2026-11-06 DONE: merge settings according to [initial plan](doc/BRIEF.md) #_1
+x (D) 2026-11-09 2026-11-06 DONE: more complex configurable object resolver and filter components #_6

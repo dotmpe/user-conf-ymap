@@ -1,0 +1,4 @@
+(E) 2026-11-06 TODO: fix help; docstrings and manual [User-Conf ymap UI](doc/TOOL_USERCONF_YMAP_CLI.md) #_2
+(F) 2026-11-06 TODO: add JSON path; implement non-YAML path, ie. JSON + simple resolver (no need for jq) @dev #_3
+(E) 2026-11-06 TODO: testing #_4
+(F) 2026-11-06 TODO: project style; choose, set and follow project conventions #_5

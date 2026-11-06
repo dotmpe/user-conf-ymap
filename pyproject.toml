@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "user-conf-ymap"
-version = "0.0.1-dev"
+version = "0.0.2-dev"
 description = "Processor for templated config in Python/JSON"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -23,6 +23,7 @@ where = ["src/py"]
 
 [tool.pytest.ini_options]
 testpaths = ["test/py/userconf_ymap_test"]
+pythonpath = ["src/py"]
 
 [tool.ruff]
 line-length = 100
