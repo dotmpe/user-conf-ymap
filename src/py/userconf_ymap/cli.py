@@ -29,8 +29,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
                                      description=__description__,
                                      epilog=__doc__)
     parser.add_argument('-V', '--version', action='version', version='%(prog)s '+__version__)
-    parser.add_argument("-q", "--quiet", action='store_true',
-                        help='set output threshold warning and above')
+    # TODO: Can --quiet be made to overrule earlier debug/verbose arguments...
+    #parser.add_argument("-q", "--quiet", action='store_true',
+    #                    help='set output threshold warning and above')
     parser.add_argument("-v", "--verbose", action='store_true',
                         help='set output threshold info and above')
     parser.add_argument("-vv", "--debug", action='store_true',
