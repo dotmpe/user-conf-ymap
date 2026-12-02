@@ -5,7 +5,7 @@ import pytest
 
 from userconf_ymap.cli import main
 from userconf_ymap.format import PlaceholderExpander
-from userconf_ymap.merge import merge_values, run_merge
+from userconf_ymap.merge import merge_values, run_merge_settings
 from userconf_ymap.profile import SETTINGS, Pipeline
 from userconf_ymap.store import NullStore
 
@@ -41,7 +41,7 @@ def test_merge_values_keeps_the_library_default():
 #        store=NullStore(),
 #    )
 #
-#    run_merge(pipeline, "source.yml", [])
+#    run_merge_settings(pipeline, "source.yml", [])
 #
 #    assert resolver.calls == [
 #        ("source.yml", SETTINGS.defines),

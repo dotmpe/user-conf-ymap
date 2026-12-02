@@ -11,7 +11,7 @@ import sys
 from collections.abc import Mapping
 
 from .leaf import ConfigError, ContextError
-from .merge import run_merge
+from .merge import run_merge_settings
 from .profile import (
     Pipeline,
     make_pipeline,
@@ -118,7 +118,7 @@ def main(argv: list[str] | None = None) -> None:
             sys.exit(1)
         try:
             pipeline = pipeline_for_merge(args)
-            run_merge(pipeline, args.yml, args.select, args.single_string)
+            run_merge_settings(pipeline, args.yml, args.select, args.single_string)
         except (ConfigError, ContextError) as exc:
             print(f"user-conf-ymap: {exc}", file=sys.stderr)
             sys.exit(1)

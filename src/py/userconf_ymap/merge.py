@@ -27,7 +27,7 @@ def merge_values(definitions: dict, placeholders: dict, expander=None) -> dict:
     return expander.expand(definitions, placeholders)
 
 
-def run_merge(pipeline: Pipeline, source: str, select: Sequence[str],
+def run_merge_settings(pipeline: Pipeline, source: str, select: Sequence[str],
               single_string=False) -> None:
     datasets = {}
     for slot, selector in pipeline.selectors.items():
